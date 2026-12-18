@@ -9,13 +9,18 @@
 [![macOS](https://img.shields.io/badge/macOS-13.0%2B%20(Ventura%20%7C%20Sonoma%20%7C%20Sequoia)-black?style=for-the-badge&logo=apple)](https://github.com)
 [![Architecture](https://img.shields.io/badge/Architecture-Universal%202%20(Intel%20%2B%20Apple%20Silicon)-007AFF?style=for-the-badge)](https://github.com)
 [![Swift](https://img.shields.io/badge/Swift-5.9%20%7C%20SwiftUI%20%2B%20AppKit-FA7343?style=for-the-badge&logo=swift)](https://github.com)
-[![Version](https://img.shields.io/badge/Version-v0.7.2-34C759?style=for-the-badge)](https://github.com/mic1491/ITDoctorTurboControl/releases)
+[![Version](https://img.shields.io/badge/Version-v0.7.3-34C759?style=for-the-badge)](https://github.com/mic1491/ITDoctorTurboControl/releases)
 
 [繁體中文](README.md) · [English Description](#english-overview) · [日本語](#日本語-概要) · [简体中文](#简体中文-说明) · [立即下載最新發行版](#-下載與安裝指引)
 
 </div>
 
 ---
+
+## 🆕 v0.7.3 更新重點
+- **Turbo 控制設定改用白話**：「自動規則」「安靜時段」「這些 App 開著時開啟／關閉 Turbo」，拿掉術語和過長的說明。
+- **修正**：重新啟動後，總覽的模式切換會正確顯示您上次選的模式（例如「手動」）。
+- **效益分析**：結果標題不再顯示表情符號。
 
 ## 🆕 v0.7.2 更新重點
 
@@ -207,9 +212,9 @@ MacBook 在輕薄機身下運行 Intel 處理器時，原廠 macOS 傾向於在�
 
 ## 📥 下載與安裝指引
 
-[![Direct Download v0.7.2](https://img.shields.io/badge/Download_Directly-v0.7.2_Zip-success?style=for-the-badge&logo=apple&color=34C759)](https://github.com/mic1491/ITDoctorTurboControl/releases/download/v0.7.2/ITDoctorTurboControl-v0.7.2.zip)
+[![Direct Download v0.7.3](https://img.shields.io/badge/Download_Directly-v0.7.3_Zip-success?style=for-the-badge&logo=apple&color=34C759)](https://github.com/mic1491/ITDoctorTurboControl/releases/download/v0.7.3/ITDoctorTurboControl-v0.7.3.zip)
 
-1. 點擊上方按鈕直接下載 **[`ITDoctorTurboControl-v0.7.2.zip`（點我直接下載）](https://github.com/mic1491/ITDoctorTurboControl/releases/download/v0.7.2/ITDoctorTurboControl-v0.7.2.zip)**，或前往右側 [Releases 頁面](https://github.com/mic1491/ITDoctorTurboControl/releases)。
+1. 點擊上方按鈕直接下載 **[`ITDoctorTurboControl-v0.7.3.zip`（點我直接下載）](https://github.com/mic1491/ITDoctorTurboControl/releases/download/v0.7.3/ITDoctorTurboControl-v0.7.3.zip)**，或前往右側 [Releases 頁面](https://github.com/mic1491/ITDoctorTurboControl/releases)。
 2. 下載完成後解壓縮，將 **`IT Doctor Turbo Control.app`** 拖曳至您的 **「應用程式（Applications）」** 資料夾。
 3. 啟動應用程式（常駐於螢幕頂部的選單列）。
 
@@ -277,7 +282,7 @@ MacBook 在輕薄機身下運行 Intel 處理器時，原廠 macOS 傾向於在�
 - **Clean Uninstallation**: Built-in 1-click uninstaller to completely purge launch daemons, login items, and caches.
 
 ### 📥 English Installation Guide
-1. Click the green badge above or download [`ITDoctorTurboControl-v0.7.2.zip`](https://github.com/mic1491/ITDoctorTurboControl/releases/download/v0.7.2/ITDoctorTurboControl-v0.7.2.zip).
+1. Click the green badge above or download [`ITDoctorTurboControl-v0.7.3.zip`](https://github.com/mic1491/ITDoctorTurboControl/releases/download/v0.7.3/ITDoctorTurboControl-v0.7.3.zip).
 2. Unzip and drag `IT Doctor Turbo Control.app` into your `/Applications` folder.
 3. If macOS displays **"Cannot be opened because the developer cannot be verified"**:
    - Right-click (`Control + Click`) the app in Finder and choose **Open**, then click **Open** in the dialog.
@@ -310,5 +315,5 @@ MacBook 在輕薄機身下運行 Intel 處理器時，原廠 macOS 傾向於在�
 ## 👨‍💻 作者與致謝
 
 - **開發者**：Matt
-- **版本**：v0.7.2 (Universal 2)
+- **版本**：v0.7.3 (Universal 2)
 - **版權聲明**：Copyright © 2026 Matt. All Rights Reserved. 個人免費使用。
