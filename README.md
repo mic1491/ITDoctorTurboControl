@@ -9,13 +9,20 @@
 [![macOS](https://img.shields.io/badge/macOS-13.0%2B%20(Ventura%20%7C%20Sonoma%20%7C%20Sequoia)-black?style=for-the-badge&logo=apple)](https://github.com)
 [![Architecture](https://img.shields.io/badge/Architecture-Universal%202%20(Intel%20%2B%20Apple%20Silicon)-007AFF?style=for-the-badge)](https://github.com)
 [![Swift](https://img.shields.io/badge/Swift-5.9%20%7C%20SwiftUI%20%2B%20AppKit-FA7343?style=for-the-badge&logo=swift)](https://github.com)
-[![Version](https://img.shields.io/badge/Version-v0.7.0-34C759?style=for-the-badge)](https://github.com/mic1491/ITDoctorTurboControl/releases)
+[![Version](https://img.shields.io/badge/Version-v0.7.2-34C759?style=for-the-badge)](https://github.com/mic1491/ITDoctorTurboControl/releases)
 
 [繁體中文](README.md) · [English Description](#english-overview) · [日本語](#日本語-概要) · [简体中文](#简体中文-说明) · [立即下載最新發行版](#-下載與安裝指引)
 
 </div>
 
 ---
+
+## 🆕 v0.7.2 更新重點
+
+- **選單列更精簡**：全部勾選時寬度約 106 點（原 159 點）；時脈顯示為 `2.1G`、風扇為 `3.1k`，電量直接畫在電池圖示裡，最左邊用閃電／斜線閃電表示 Turbo 開關。
+- **歷史頁更清爽**：圖表指標改成下拉選單、同時顯示兩項時不再疊兩層填色；「Turbo 開關前後比較」的操作收進「…」選單；智慧調校卡片移到最下方並改用白話。
+- **偏好設定更簡潔**：拿掉頂部與底部的重複按鈕；語言移到「一般」、桌面小工具改成開關、診斷資訊移到「權限元件」。
+- **修正**：重新啟動後，自動切換的情境會正確顯示上次的選擇（先前總是顯示「智慧」）。
 
 ## 🆕 v0.7.0 更新重點
 
@@ -200,9 +207,9 @@ MacBook 在輕薄機身下運行 Intel 處理器時，原廠 macOS 傾向於在�
 
 ## 📥 下載與安裝指引
 
-[![Direct Download v0.7.0](https://img.shields.io/badge/Download_Directly-v0.7.0_Zip-success?style=for-the-badge&logo=apple&color=34C759)](https://github.com/mic1491/ITDoctorTurboControl/releases/download/v0.7.0/ITDoctorTurboControl-v0.7.0.zip)
+[![Direct Download v0.7.2](https://img.shields.io/badge/Download_Directly-v0.7.2_Zip-success?style=for-the-badge&logo=apple&color=34C759)](https://github.com/mic1491/ITDoctorTurboControl/releases/download/v0.7.2/ITDoctorTurboControl-v0.7.2.zip)
 
-1. 點擊上方按鈕直接下載 **[`ITDoctorTurboControl-v0.7.0.zip`（點我直接下載）](https://github.com/mic1491/ITDoctorTurboControl/releases/download/v0.7.0/ITDoctorTurboControl-v0.7.0.zip)**，或前往右側 [Releases 頁面](https://github.com/mic1491/ITDoctorTurboControl/releases)。
+1. 點擊上方按鈕直接下載 **[`ITDoctorTurboControl-v0.7.2.zip`（點我直接下載）](https://github.com/mic1491/ITDoctorTurboControl/releases/download/v0.7.2/ITDoctorTurboControl-v0.7.2.zip)**，或前往右側 [Releases 頁面](https://github.com/mic1491/ITDoctorTurboControl/releases)。
 2. 下載完成後解壓縮，將 **`IT Doctor Turbo Control.app`** 拖曳至您的 **「應用程式（Applications）」** 資料夾。
 3. 啟動應用程式（常駐於螢幕頂部的選單列）。
 
@@ -270,7 +277,7 @@ MacBook 在輕薄機身下運行 Intel 處理器時，原廠 macOS 傾向於在�
 - **Clean Uninstallation**: Built-in 1-click uninstaller to completely purge launch daemons, login items, and caches.
 
 ### 📥 English Installation Guide
-1. Click the green badge above or download [`ITDoctorTurboControl-v0.7.0.zip`](https://github.com/mic1491/ITDoctorTurboControl/releases/download/v0.7.0/ITDoctorTurboControl-v0.7.0.zip).
+1. Click the green badge above or download [`ITDoctorTurboControl-v0.7.2.zip`](https://github.com/mic1491/ITDoctorTurboControl/releases/download/v0.7.2/ITDoctorTurboControl-v0.7.2.zip).
 2. Unzip and drag `IT Doctor Turbo Control.app` into your `/Applications` folder.
 3. If macOS displays **"Cannot be opened because the developer cannot be verified"**:
    - Right-click (`Control + Click`) the app in Finder and choose **Open**, then click **Open** in the dialog.
@@ -303,5 +310,5 @@ MacBook 在輕薄機身下運行 Intel 處理器時，原廠 macOS 傾向於在�
 ## 👨‍💻 作者與致謝
 
 - **開發者**：Matt
-- **版本**：v0.7.0 (Universal 2)
+- **版本**：v0.7.2 (Universal 2)
 - **版權聲明**：Copyright © 2026 Matt. All Rights Reserved. 個人免費使用。
