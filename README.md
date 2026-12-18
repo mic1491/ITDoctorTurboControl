@@ -212,7 +212,7 @@ MacBook 在輕薄機身下運行 Intel 處理器時，原廠 macOS 傾向於在�
 
 ## 📥 下載與安裝指引
 
-[![Direct Download v0.7.2](https://img.shields.io/badge/Download_Directly-v0.7.3_Zip-success?style=for-the-badge&logo=apple&color=34C759)](https://github.com/mic1491/ITDoctorTurboControl/releases/download/v0.7.3/ITDoctorTurboControl-v0.7.3.zip)
+[![Direct Download v0.7.3](https://img.shields.io/badge/Download_Directly-v0.7.3_Zip-success?style=for-the-badge&logo=apple&color=34C759)](https://github.com/mic1491/ITDoctorTurboControl/releases/download/v0.7.3/ITDoctorTurboControl-v0.7.3.zip)
 
 1. 點擊上方按鈕直接下載 **[`ITDoctorTurboControl-v0.7.3.zip`（點我直接下載）](https://github.com/mic1491/ITDoctorTurboControl/releases/download/v0.7.3/ITDoctorTurboControl-v0.7.3.zip)**，或前往右側 [Releases 頁面](https://github.com/mic1491/ITDoctorTurboControl/releases)。
 2. 下載完成後解壓縮，將 **`IT Doctor Turbo Control.app`** 拖曳至您的 **「應用程式（Applications）」** 資料夾。
